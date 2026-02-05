@@ -1,85 +1,65 @@
+# 🏋️ Fitness Center FAQ Chatbot
 
-# 📘 Project Documentation
-
-
-**Fitness Center FAQ Chatbot**
-
----
-
-## 1. Introduction
-
-The Fitness Center FAQ Chatbot is an interactive web application that helps gym members quickly access information about memberships, facilities, and services. The chatbot provides instant responses using an offline knowledge base.
+An interactive gym assistant chatbot built using **Python** and **Streamlit**.  
+It answers questions about gym facilities, memberships, and services using an offline knowledge base.
 
 ---
 
-## 2. Objectives
+## 🚀 Features
 
-- Build an interactive chatbot interface
-- Provide instant gym-related information
-- Create a modern web UI using Streamlit
-- Implement keyword-based response logic
+- Interactive chatbot with typing animation
+- Modern gym-themed UI
+- Sidebar with gym information
+- Expandable FAQ knowledge base
+- Runs completely offline (no API required)
+- Clean chat history interface
 
 ---
 
-## 3. Technologies Used
+## 🛠️ Technologies Used
 
 - Python
 - Streamlit
-- CSS styling
-- Rule-based chatbot logic
+- Custom CSS styling
 
 ---
 
-## 4. System Architecture
+## 📂 Project Structure
 
-User Input → Keyword Matching Engine → Database → Response Output
+fitness-faq-chatbot/
+│
+├── app.py # Main Streamlit application
+├── gym_data.py # FAQ knowledge base
+├── assistant.gif # Chatbot avatar (optional)
+└── README.md
 
----
-
-## 5. Implementation
-
-The chatbot uses a dictionary-based system. When a user asks a question:
-
-- The system scans for keywords
-- Retrieves the matching answer
-- Displays response with typing animation
 
 ---
 
-## 6. Features
+## ▶️ How to Run the Project
 
-- Chat history interface
-- Typing animation
-- Sidebar information panel
-- Expandable knowledge base
+### 1. Install dependencies
+pip install streamlit
+2. Run the app
+streamlit run app.py
+3. Open browser
+The app will open at:
 
----
+http://localhost:8501
 
-## 7. Results
+*🧠 How It Works
+The chatbot uses keyword matching to retrieve answers from a stored FAQ dictionary.
 
-The system successfully answers gym-related queries in real-time and provides a smooth interactive experience.
+Steps:
+User asks a question
+System searches keywords in the FAQ database
+Matching answer is displayed with typing animation
 
----
+*🔮 Future Improvements
+Voice assistant support
+Database integration
+AI-based response generation
 
-## 8. Limitations
+User login & booking system
 
-- Limited to predefined FAQ responses
-- No AI learning capability
-- Requires manual updates
-
----
-
-## 9. Future Scope
-
-- AI integration
-- Database storage
-- Voice interaction
-- Online deployment
-
----
-
-## 10. Conclusion
-
-This project demonstrates how rule-based chatbots can provide effective customer assistance in fitness centers.
-
--
+Online deployment
